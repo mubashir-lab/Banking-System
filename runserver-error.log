@@ -1,0 +1,66 @@
+[12/Aug/2026 09:05:24] "GET / HTTP/1.1" 200 6996
+[12/Aug/2026 09:05:24] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[12/Aug/2026 09:05:24] "GET /api/auth/csrf/ HTTP/1.1" 200 29
+[12/Aug/2026 09:05:24] "GET /api/profile/ HTTP/1.1" 200 42
+[12/Aug/2026 09:05:24] "GET /api/wallet/ HTTP/1.1" 200 149
+[12/Aug/2026 09:05:24] "GET /api/transactions/ HTTP/1.1" 200 826
+transfer_view_entered method=POST user_id=3
+transfer_request receiver=asad@gmail.com amount=500 description_length=0 fields=['amount', 'description', 'receiver']
+transfer_serializer_validation_start
+transfer_serializer_validation_succeeded
+transfer_service_call reference=afdcdd8e-00c0-44aa-96a4-9082b5af1068
+transfer_view_unexpected_failure user_id=3
+Traceback (most recent call last):
+  File "E:\Banking System\wallet\views.py", line 135, in transfers
+    tx, created = transfer(sender=request.user, **payload)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: transfer() got an unexpected keyword argument 'receiver'
+[12/Aug/2026 09:05:49] "POST /api/wallet/transfer/ HTTP/1.1" 500 45
+[12/Aug/2026 09:08:07] "GET / HTTP/1.1" 200 6996
+[12/Aug/2026 09:08:07] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[12/Aug/2026 09:08:07] "GET /api/auth/csrf/ HTTP/1.1" 200 29
+[12/Aug/2026 09:08:07] "GET /api/profile/ HTTP/1.1" 200 42
+[12/Aug/2026 09:08:07] "GET /api/wallet/ HTTP/1.1" 200 149
+[12/Aug/2026 09:08:07] "GET /api/transactions/ HTTP/1.1" 200 826
+transfer_view_entered method=POST user_id=3
+transfer_request receiver=asad@gmail.com amount=500 description_length=2 fields=['amount', 'description', 'receiver']
+transfer_serializer_validation_start
+transfer_serializer_validation_succeeded
+transfer_service_call reference=9e3c987f-cc5b-4cf4-94eb-511b50007433
+transfer_view_unexpected_failure user_id=3
+Traceback (most recent call last):
+  File "E:\Banking System\wallet\views.py", line 135, in transfers
+    tx, created = transfer(sender=request.user, **payload)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: transfer() got an unexpected keyword argument 'receiver'
+[12/Aug/2026 09:08:27] "POST /api/wallet/transfer/ HTTP/1.1" 500 45
+[12/Aug/2026 09:11:24] "GET / HTTP/1.1" 200 6996
+[12/Aug/2026 09:11:25] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+[12/Aug/2026 09:11:25] "GET /api/auth/csrf/ HTTP/1.1" 200 29
+[12/Aug/2026 09:11:25] "GET /api/profile/ HTTP/1.1" 200 42
+[12/Aug/2026 09:11:25] "GET /api/wallet/ HTTP/1.1" 200 149
+[12/Aug/2026 09:11:25] "GET /api/transactions/ HTTP/1.1" 200 826
+transfer_view_entered method=POST user_id=3
+transfer_request receiver=asad@gmail.com amount=100 description_length=0 fields=['amount', 'description', 'receiver']
+transfer_serializer_validation_start
+transfer_serializer_validation_succeeded
+transfer_service_call reference=210cbb0d-288a-4624-b5a1-545316d0e982
+transfer_view_unexpected_failure user_id=3
+Traceback (most recent call last):
+  File "E:\Banking System\wallet\views.py", line 135, in transfers
+    response_data = TransactionSerializer(tx).data
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: transfer() got an unexpected keyword argument 'receiver'
+[12/Aug/2026 09:11:41] "POST /api/wallet/transfer/ HTTP/1.1" 500 45
+transfer_view_entered method=POST user_id=3
+transfer_request receiver=bakar@gmail.com amount=100 description_length=0 fields=['amount', 'description', 'receiver']
+transfer_serializer_validation_start
+transfer_serializer_validation_succeeded
+transfer_service_call reference=46e94d7e-f1eb-4791-830a-93c7c4316837
+transfer_view_unexpected_failure user_id=3
+Traceback (most recent call last):
+  File "E:\Banking System\wallet\views.py", line 135, in transfers
+    response_data = TransactionSerializer(tx).data
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: transfer() got an unexpected keyword argument 'receiver'
+[12/Aug/2026 09:11:50] "POST /api/wallet/transfer/ HTTP/1.1" 500 45
